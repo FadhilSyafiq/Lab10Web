@@ -31,9 +31,9 @@ class Mahasiswa
     }
 }
 
-$mahasiswa1 = new Mahasiswa('20261001', 'Andi Saputra', 'Teknik Informatika');
-$mahasiswa2 = new Mahasiswa('20261002', 'Budi Santoso', 'Sistem Informasi');
-$mahasiswa3 = new Mahasiswa('20261003', 'Citra Amelia', 'Manajemen Informatika');
+$mahasiswa1 = new Mahasiswa('20261001', 'Fadhil Syafiq Abdullah', 'Teknik Informatika');
+$mahasiswa2 = new Mahasiswa('20261002', 'Damar Satryo Pambudi', 'Sistem Informasi');
+$mahasiswa3 = new Mahasiswa('20261003', 'Varel Nico Ramadhan', 'Manajemen Informatika');
 
 // Ubah hanya data mahasiswa kedua untuk membuktikan object independen.
 $mahasiswa2->ubahProgramStudi('Teknik Informatika');
