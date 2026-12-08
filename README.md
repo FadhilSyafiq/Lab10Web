@@ -1,4 +1,4 @@
-# Lab11 - PHP OOP DAN FRAMEWORK MODULAR
+# Lab10 - PHP OOP DAN FRAMEWORK MODULAR
 ## Nama : Fadhil Syafiq Abdullah
 ## NIM : 312510161
 ## Kelas : I251B
