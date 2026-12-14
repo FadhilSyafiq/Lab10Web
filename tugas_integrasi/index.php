@@ -20,6 +20,7 @@ $page = $segments[1] ?? 'index';
 
 $routes = [
     'artikel/index' => __DIR__ . '/module/artikel/index.php',
+    'artikel/api-demo' => __DIR__ . '/module/artikel/api-demo.php',
     'artikel/tambah' => __DIR__ . '/module/artikel/tambah.php',
     'artikel/ubah' => __DIR__ . '/module/artikel/ubah.php',
     'artikel/hapus' => __DIR__ . '/module/artikel/hapus.php',
